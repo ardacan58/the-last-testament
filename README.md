@@ -9,13 +9,14 @@ A game made by team CTRL-G for Santral Jam 3.
 | | |
 |---|---|
 | **Role** | Developer, team of 5 (CTRL-G) |
+| **Built with** | Unreal Engine |
 | **Platform** | Windows |
 | **Context** | Made for Santral Jam 3 |
 | **Released** | November 2025 |
 
 ## My contribution
 
-**Developer.** I worked on the game's code.
+**Developer.** I worked on the game's code in Unreal Engine.
 
 ## Team: CTRL-G
 
