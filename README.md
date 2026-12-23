@@ -21,7 +21,7 @@ A game made by team CTRL-G for Santral Jam 3.
 ## Team: CTRL-G
 
 - Muhammet Mustafa Taşdemir
-- Yildirs
+- Yıldız Söner
 - Azrak Özerkan
 - Esra Tosun
 - Arda Can Ataseven
